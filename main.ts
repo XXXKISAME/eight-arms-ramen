@@ -1,4 +1,4 @@
-// Entry: copy the bundled wordless image to entry.png.
+// Entry (validated): copy the bundled wordless image to entry.png.
 import { copyFileSync, mkdirSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
